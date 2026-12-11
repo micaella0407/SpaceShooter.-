@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #08001f, #160044);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    color: #00eaff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px auto;
+    max-width: 500px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+canvas {
+    background: #050014;
+    border: 3px solid #00eaff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00eaff;
+    max-width: 100%;
+}
+
+.instructions {
+    margin-top: 15px;
+    color: #b9b9ff;
+}
+
+.game-over {
+    display: none;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(10, 0, 40, 0.95);
+    padding: 30px;
+    border: 2px solid #00eaff;
+    border-radius: 15px;
+    width: 85%;
+}
+
+.game-over h2 {
+    color: #ff3860;
+    margin-bottom: 15px;
+}
+
+.game-over p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #00eaff;
+    color: #08001f;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
